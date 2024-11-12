@@ -12,7 +12,21 @@ However, here is a simple list of actions for setting up DOSBOX and building Ope
 5. to (gracefully) exit from within DOSBOX type `exit`
 6. edit DOSBOX configuration as needed `nano ~/dosbox/dosbox-0.74-3.conf`
 
-### 
+### Build OpenWatcom v2 (aka OW2)
 1. `git clone git@github.com:open-watcom/open-watcom-v2.git` 
 2. `cd open-watcom-v2`
-3. 
+3. in _setvars.sh_ uncomment `export OWDOSBOX=dosbox` 
+4. in _setvars.sh_ modify OWRELROOT to set path to copy OW2 build, by default it is "rel" subdirectory in OW2 root
+5. `sudo ./build.sh rel`
+6. make a cup of tea as it will take a long time...
+
+### Configure Shell Environment variables
+1. Open the . bashrc file using a text editor. ...
+Go to the end of the file.
+Paste the export syntax at the end of the file. export PATH="/Directory1:$PATH"
+Save and exit.
+Execute the script or reboot the system to make the changes live. To verify the changes, run echo
+
+### Test Compile and Run a Minimal Program
+1. `wcl -bt=dos $WATCOM/src/hello.c`
+2. run it `dosbox hello.exe`
