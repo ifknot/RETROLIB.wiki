@@ -16,9 +16,9 @@ However, here is a simple list of actions for setting up DOSBOX and building Ope
 1. `git clone git@github.com:open-watcom/open-watcom-v2.git` 
 2. `cd open-watcom-v2`
 3. in _setvars.sh_ uncomment `export OWDOSBOX=dosbox` 
-4. in _setvars.sh_ modify OWRELROOT to set path to copy OW2 build, by default it is "rel" subdirectory in OW2 root
-5. `sudo ./build.sh rel`
-6. make a cup of tea as it will take a long time...
+4. in _setvars.sh_ modify `OWRELROOT` to set path to copy the final OW2 build to - by default it is the _/rel_ subdirectory in OW2 root
+5. `./build.sh rel`
+6. make a cup of tea, as it will take a long time...
 
 ### Configure Shell Environment variables
 1. Open the . bashrc file using a text editor. ...
