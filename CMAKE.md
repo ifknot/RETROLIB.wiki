@@ -7,20 +7,26 @@
 3. test with `cmake --help`
 
 ### OW2 cross-compilation commands for CMake 3.18 and above.
-16-bit DOS Target cmake command
++ 16-bit DOS Target cmake command
+
 `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS -D CMAKE_SYSTEM_PROCESSOR=I86 ...`
 
-32-bit DOS Target cmake command
++ 32-bit DOS Target cmake command
+
 `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS ...`
 
-16-bit OS2 Target cmake command
++ 16-bit OS2 Target cmake command
+
 `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=OS2 -D CMAKE_SYSTEM_PROCESSOR=I86 ...`
 
-32-bit OS2 Target cmake command
++ 32-bit OS2 Target cmake command
+
 `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=OS2 ...`
 
-32-bit Windows Target cmake command
++ 32-bit Windows Target cmake command
+
 `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Windows ...`
 
-32-bit Linux Target cmake command
++ 32-bit Linux Target cmake command
+
 `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux ...`
