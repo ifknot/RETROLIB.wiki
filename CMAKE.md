@@ -9,7 +9,7 @@
 ### Simple Example 
 1. change to the directory where _CMakeLists.txt_ is located
 2. Prepare the _Makefile_: `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS -D CMAKE_SYSTEM_PROCESSOR=I86 -S. -B BUILD`
-3. Build the executable: `cmake --build BUILD`
+3. Invoke the build tool on the developers behalf: `cmake --build BUILD`
 4. Test in DOSBOX
 
 
