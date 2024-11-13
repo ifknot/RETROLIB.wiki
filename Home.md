@@ -10,7 +10,7 @@ However, here is a simple list of actions for setting up DOSBOX and building Ope
 3. `mkdir ~/dosbox/`
 4. to run type `dosbox`
 5. to (gracefully) exit from within DOSBOX type `exit`
-6. edit DOSBOX configuration as needed `nano ~/dosbox/dosbox-0.74-3.conf`
+6. edit DOSBOX configuration as needed `nano ~/dosbox/.dosbox-0.74-3.conf`
 
 ### Build OpenWatcom v2 (aka OW2)
 1. `git clone git@github.com:open-watcom/open-watcom-v2.git` 
