@@ -1,6 +1,26 @@
 # LINUX
-## Use CMAKE with OpenWatcom 2 to build DOS programs
+## Use CMAKE with OpenWatcom 2 (OW2) to build DOS programs
 
 ### Install CMAKE
 1. `sudo apt update`
 2. `sudo apt install cmake`
+3. test with `cmake --help`
+
+### OW2 cross-compilation commands for CMake 3.18 and above.
+16-bit DOS Target cmake command
+`cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS -D CMAKE_SYSTEM_PROCESSOR=I86 ...`
+
+32-bit DOS Target cmake command
+`cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS ...`
+
+16-bit OS2 Target cmake command
+`cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=OS2 -D CMAKE_SYSTEM_PROCESSOR=I86 ...`
+
+32-bit OS2 Target cmake command
+`cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=OS2 ...`
+
+32-bit Windows Target cmake command
+`cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Windows ...`
+
+32-bit Linux Target cmake command
+`cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux ...`
