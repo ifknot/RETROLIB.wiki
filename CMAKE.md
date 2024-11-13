@@ -6,6 +6,13 @@
 2. `sudo apt install cmake`
 3. test with `cmake --help`
 
+### Simple Example 
+1. change to the directory where _CMakeLists.txt_ is located
+2. Prepare the _Makefile_: `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS -D CMAKE_SYSTEM_PROCESSOR=I86 -S. -B BUILD`
+3. Build the executable: `cmake --build BUILD`
+4. Test in DOSBOX
+
+
 ### OW2 cross-compilation commands for CMake 3.18 and above.
 + 16-bit DOS Target cmake command
 
