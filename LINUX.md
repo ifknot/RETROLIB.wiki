@@ -1,4 +1,4 @@
-# LINUX 
+# WATCOM
 ## Build Open Watcom V2.0 from source 
 Open Watcom has detailed build instructions here: [Building Open Watcom v2](https://github.com/open-watcom/open-watcom-v2/wiki/Build)
 
