@@ -21,6 +21,12 @@ C:
 1. go to the release page, click _Assets_ and dowload the latest continuous integration build [Source code
 (tar.gz)](https://github.com/open-watcom/open-watcom-v2/releases)
 2. extract it `tar xvzf open-watcom-v2-Last-CI-build.tar.gz` 
-
+3. `cd open-watcom-v2-Last-CI-build`
+4. open the file _setvars.sh_ and search for line with `export OWTOOLS` and change it to:
+`export OWTOOLS=CLANG`
+5. search for the line with `export OWDOSBOX`, uncomment and change it to:
+`export OWDOSBOX=dosbox`
+6. make a folder on your path for OW2 e.g. `sudo mkdir -p /opt/watcom`
+5. build OW2 into your folder `sudo ./build.sh /opt/watcom`
 
 
