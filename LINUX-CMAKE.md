@@ -1,4 +1,4 @@
-# LINUX
+# CMAKE
 ## Use CMAKE with OpenWatcom 2 (OW2) to build DOS programs
 
 ### Install CMAKE
