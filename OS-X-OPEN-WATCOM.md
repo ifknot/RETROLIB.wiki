@@ -10,8 +10,11 @@
 2. make a DOS folder in your home folder `mkdir ~/DOS`
 3. edit DOSBOX's config file `open -e ~/Library/Preferences/DOSBox\ 0.74-3-3\ Preferences`
 4. scroll to the end of the config file and add:
-    @ECHO OFF
-    MOUNT C ~/DOS/
-    C:
+```
+@ECHO OFF
+MOUNT C ~/DOS/
+C:
+```
+
 
 
