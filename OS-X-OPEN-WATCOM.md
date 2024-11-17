@@ -27,6 +27,14 @@ C:
 5. search for the line with `export OWDOSBOX`, uncomment and change it to:
 `export OWDOSBOX=dosbox`
 6. make a folder on your path for OW2 e.g. `sudo mkdir -p /opt/watcom`
-5. build OW2 into your folder `sudo ./build.sh /opt/watcom`
+7. build OW2 into your folder `sudo ./build.sh /opt/watcom`
+8. make a cup of tea, as it will take a long time...
+
+### Configure OW2 Toolchain Environment Variables
+```
+export WATCOM=/opt/watcom
+export PATH=$PATH:$WATCOM/armo64
+export EDDAT=$WATCOM/eddat
+```
 
 
