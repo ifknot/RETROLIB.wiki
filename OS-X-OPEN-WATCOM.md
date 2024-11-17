@@ -18,7 +18,7 @@ C:
 5. test `dosbox`
 
 ### Build OpenWatcom v2 (aka OW2)
-1. go to the release page and dowload [Source code
+1. go to the release page, click _Assets_ and dowload [Source code
 (tar.gz)](https://github.com/open-watcom/open-watcom-v2/releases)
 2. extract it `tar xvzf open-watcom-v2-2024-02-02-Build.tar.gz` (or whatever the lastest version's file name is)
 
