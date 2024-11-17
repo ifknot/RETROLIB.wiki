@@ -27,8 +27,8 @@ C:
 5. search for the line with `export OWDOSBOX`, uncomment and change it to:
 `export OWDOSBOX=dosbox`
 6. build OW2 `./build.sh`
-7. copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into `./build.sh watcom`
-8. make a cup of tea, as it will take a long time...
+7. make a cup of tea, as it will take a long time...
+8. copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries `./build.sh watcom`
 9. make a folder on your path for OW2 e.g. `sudo mkdir -p /opt/watcom`
 10. copy everything over `cd watcom && copy -a . /opt/watcom`
 
