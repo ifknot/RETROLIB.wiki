@@ -26,7 +26,7 @@ C:
 `export OWTOOLS=CLANG`
 5. search for the line with `export OWDOSBOX`, uncomment and change it to:
 `export OWDOSBOX=dosbox`
-6. 
+6. search for and uncomment `export OWOBJDIR=binbuild`
 7. build OW2 `./build.sh`
 8. make a cup of tea, as it will take a long time...
 9. copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries `./build.sh watcom`
