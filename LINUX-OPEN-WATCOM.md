@@ -17,8 +17,10 @@ However, here is a simple list of actions for setting up DOSBOX and building Ope
 2. `cd open-watcom-v2`
 3. in _setvars.sh_ uncomment `export OWDOSBOX=dosbox` 
 4. in _setvars.sh_ modify `OWRELROOT` to set path to copy the final OW2 build to - by default it is the _/rel_ subdirectory in OW2 root
-5. `./build.sh rel`
-6. make a cup of tea, as it will take a long time...
+5. `source ./setvars.sh` execute commands stored within setvars.sh to set up the environment variables for building
+6. `./build.sh` compile the OpenWatcom compiler using your clang compiler on your ARM64 platform. 
+7. make a cup of tea, as it will take a long time...
+8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory.
 
 ### Configure Shell Environment variables
 1. Open the . bashrc file using a text editor. ...
