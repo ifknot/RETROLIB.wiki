@@ -29,9 +29,9 @@ C:
 6. search for and uncomment `export OWOBJDIR=binbuild`
 7. build OW2 `./build.sh`
 8. make a cup of tea, as it will take a long time...
-9. copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries `./build.sh watcom`
+9. `/buikd/binbuild` will contain the resulting compilers, supporting headers for all supported platforms, as well as the libraries 
 10. make a folder on your path for OW2 e.g. `sudo mkdir -p /opt/watcom`
-11. copy everything over `cd watcom && copy -a . /opt/watcom`
+11. copy everything over `cd /buikd/binbuild && copy -a . /opt/watcom`
 
 ### Configure OW2 Toolchain Environment Variables
 ```
