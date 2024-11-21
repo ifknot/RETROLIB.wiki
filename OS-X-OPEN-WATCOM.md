@@ -19,25 +19,28 @@ C:
 
 ### Build OpenWatcom v2 (aka OW2)
 1. go to the release page, click _Assets_ and dowload the latest continuous integration build [Source code
-(tar.gz)](https://github.com/open-watcom/open-watcom-v2/releases)
+(tar.gz)](https://github.com/open-watcom/open-watcom-v2/releases) into your home folder
 2. extract it `tar xvzf open-watcom-v2-Last-CI-build.tar.gz` 
 3. `cd open-watcom-v2-Last-CI-build`
-4. open the file _setvars.sh_ and search for line with `export OWTOOLS` and change it to:
-`export OWTOOLS=CLANG`
-5. search for the line with `export OWDOSBOX`, uncomment and change it to:
-`export OWDOSBOX=dosbox`
-6. search for and uncomment `export OWOBJDIR=binbuild`
-7. build OW2 `./build.sh`
-8. make a cup of tea, as it will take a long time...
-9. `/build/binbuild` will contain the resulting compilers, supporting headers for all supported platforms, as well as the libraries 
-10. make a folder on your path for OW2 e.g. `sudo mkdir -p /opt/watcom`
-11. copy everything over `cd /buikd/binbuild && copy -a . /opt/watcom`
+4. set up the environment to match yours - open the file _setvars.sh_ and search for and modify the following lines:
+ 
+`export OWROOT="/Users/{your_home}/open-watcom-v2-Last-CI-build"` 
+ 
+`export OWTOOLS=CLANG` 
+ 
+`export OWDOCBUILD=0` 
+ 
+`export OWGUINOBUILD=0` 
+ 
+`export OWDISTRBUILD=0` 
+ 
+`export OWDOSBOX="/Applications/DOSBox.app/Contents/MacOS/DOSBox"` 
+ 
+`export OWOBJDIR=binbuild` 
 
-### Configure OW2 Toolchain Environment Variables
-```
-export WATCOM=/opt/watcom
-export PATH=$PATH:$WATCOM/armo64
-export EDDAT=$WATCOM/eddat
-```
+5. `source ./setvars.sh` execute commands stored within setvars.sh to set up the environment variables for building
+6. `./build.sh` compile the OpenWatcom compiler using your clang compiler on your ARM64 platform. 
+7. make a cup of tea, as it will take a long time...
+8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory.
 
 
