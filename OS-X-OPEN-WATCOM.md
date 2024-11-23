@@ -41,6 +41,12 @@ C:
 5. `source ./setvars.sh` execute commands stored within _setvars.sh_ to set up the environment variables for building
 6. `./build.sh` compile the OpenWatcom compiler using your clang compiler on your ARM64 platform. 
 7. make a cup of tea, as it will take a long time...
-8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory.
+8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory (or whatever you want to call your release directory - default is _rel_)
+
+### Relocating OW2 to /opt 
+1. _/opt_ is for the installation of add-on application software packages and if you have installed Homebrew as above you will already have an _/opt_ folder - but this step is _opt_ ional 
+2. `sudo mkdir -p /opt/watcom` (`-p` prevents errors if the specified directories already exist)
+
+### Using OW2
 
 
