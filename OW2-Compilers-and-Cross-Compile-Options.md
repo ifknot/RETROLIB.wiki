@@ -1,5 +1,5 @@
 ## Open Watcom 2 Compiler
-Open watcom only uses a single compiler (one for each target CPU architecture) and the target OS is determined by a compilation flag (see Open Watcom Compiler Options)
+Open watcom only uses a single compiler (one for each target CPU architecture) and the target OS is determined by a compilation flag - a terse summary is displayed on the screen by simply entering the compiler command name (wcc, wpp, wcc386, or wpp386) with no arguments.
 
 ### 16-bit x86 compilers
 The 16-bit x86 compilers finds its OS-independent libraries in the $WATCOM/lib286 directory and its OS-dependent libraries in $WATCOM/lib286/${target_os} sub-directory. Some OSes might need extra library paths, which can be added by the LIBPATH environment variable.
