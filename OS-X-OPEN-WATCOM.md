@@ -38,15 +38,24 @@ C:
  
 `export OWOBJDIR=binbuild` 
 
-5. `source ./setvars.sh` execute commands stored within _setvars.sh_ to set up the environment variables for building
-6. `./build.sh` compile the OpenWatcom compiler using your clang compiler on your ARM64 platform. 
+5. `sudo source ./setvars.sh` execute commands stored within _setvars.sh_ to set up the environment variables for building
+6. `sudo ./build.sh` compile the OpenWatcom compiler using your clang compiler on your ARM64 platform. 
 7. make a cup of tea, as it will take a long time...
-8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory (or whatever you want to call your release directory - default is _rel_)
+8. `sudo ./build.sh rel` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _rel_ directory (or whatever you want to call your release directory - default is _rel_)
 
 ### Relocating OW2 to /opt 
-1. _/opt_ is for the installation of add-on application software packages and if you have installed Homebrew as above you will already have an _/opt_ folder - but this step is _opt_ ional 
-2. `sudo mkdir -p /opt/watcom` (`-p` prevents errors if the specified directories already exist)
+N.B. _/opt_ is for the installation of add-on application software packages and if you have installed Homebrew as above you will already have an _/opt_ folder - but this step is _opt_ ional 
+1. `sudo mkdir -p /opt/watcom` (`-p` prevents errors if the specified directories already exist)
+2. `cd rel` into your release directory 
+3. `sudo cp -a . /opt/watcom` to install your OW2 release
 
-### Using OW2
+### Set Up Toolchain and Environment for 8086 Cross Compliation
+N.B. The following will set up the environment variables and path until your next restart - edit your _~/.bash_profile_ file to set permanent changes
+1. `export WATCOM=/opt/watcom` to make life easier...
+2. `export PATH=$PATH:$WATCOM/armo64` add to your local path
+3. `export EDDAT=$WATCOM/eddat` editor information path 
+4. `export INCLUDE=$WATCOM/h` setup DOS 8088/8086 development
+5. `export LIB=$WATCOM/lib286` where the 16-bit x86 compilers in OW2 find their OS-independent libraries
+
 
 
