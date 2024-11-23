@@ -38,7 +38,7 @@ C:
  
 `export OWOBJDIR=binbuild` 
 
-5. `source ./setvars.sh` execute commands stored within setvars.sh to set up the environment variables for building
+5. `source ./setvars.sh` execute commands stored within _setvars.sh_ to set up the environment variables for building
 6. `./build.sh` compile the OpenWatcom compiler using your clang compiler on your ARM64 platform. 
 7. make a cup of tea, as it will take a long time...
 8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory.
