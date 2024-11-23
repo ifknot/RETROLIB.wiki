@@ -57,5 +57,8 @@ N.B. The following will set up the environment variables and path until your nex
 4. `export INCLUDE=$WATCOM/h` setup DOS 8088/8086 development
 5. `export LIB=$WATCOM/lib286` where the 16-bit x86 compilers in OW2 find their OS-independent libraries
 
-
+### Test Compile and Run a Minimal Program
+N.B. **wcl** is the 16-bit "compile and link" utility for C/C++
+1. `wcl -bt=dos $WATCOM/src/hello.c`
+2. run it `dosbox hello.exe`
 
