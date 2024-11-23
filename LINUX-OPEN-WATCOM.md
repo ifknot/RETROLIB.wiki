@@ -22,13 +22,17 @@ However, here is a simple list of actions for setting up DOSBOX and building Ope
 7. make a cup of tea, as it will take a long time...
 8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory.
 
-### Configure Shell Environment variables
-1. Open the . bashrc file using a text editor. ...
-Go to the end of the file.
-Paste the export syntax at the end of the file. export PATH="/Directory1:$PATH"
-Save and exit.
-Execute the script or reboot the system to make the changes live. To verify the changes, run echo
+###Set Up Toolchain and Environment for 8086 Cross Compliation
+N.B. The following will set up the environment variables and path until your next restart - edit your _~/.bashrc_ file to set permanent changes
+
+`export WATCOM=/opt/watcom` to make life easier...
+`export PATH=$PATH:$WATCOM/armo64` add to your local path
+`export EDDAT=$WATCOM/eddat` editor information path
+`export INCLUDE=$WATCOM/h` setup DOS 8088/8086 development
+`export LIB=$WATCOM/lib286` where the 16-bit x86 compilers in OW2 find their OS-independent libraries
+`echo LIB` to check
 
 ### Test Compile and Run a Minimal Program
+N.B. wcl is the 16-bit "compile and link" utility for C/C++
 1. `wcl -bt=dos $WATCOM/src/hello.c`
 2. run it `dosbox hello.exe`
