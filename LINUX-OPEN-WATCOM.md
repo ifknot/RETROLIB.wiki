@@ -22,7 +22,7 @@ However, here is a simple list of actions for setting up DOSBOX and building Ope
 7. make a cup of tea, as it will take a long time...
 8. `./build.sh watcom` copy the resulting compilers, supporting headers for all supported platforms, as well as the libraries into _watcom_ directory.
 
-###Set Up Toolchain and Environment for 8086 Cross Compliation
+### Set Up Toolchain and Environment for 8086 Cross Compliation
 N.B. The following will set up the environment variables and path until your next restart - edit your _~/.bashrc_ file to set permanent changes
 
 `export WATCOM=/opt/watcom` to make life easier...
