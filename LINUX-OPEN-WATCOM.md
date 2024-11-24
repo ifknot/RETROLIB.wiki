@@ -26,10 +26,15 @@ However, here is a simple list of actions for setting up DOSBOX and building Ope
 N.B. The following will set up the environment variables and path until your next restart - edit your _~/.bashrc_ file to set permanent changes
 
 `export WATCOM=/opt/watcom` to make life easier...
+
 `export PATH=$PATH:$WATCOM/armo64` add to your local path
+
 `export EDDAT=$WATCOM/eddat` editor information path
+
 `export INCLUDE=$WATCOM/h` setup DOS 8088/8086 development
+
 `export LIB=$WATCOM/lib286` where the 16-bit x86 compilers in OW2 find their OS-independent libraries
+
 `echo LIB` to check
 
 ### Test Compile and Run a Minimal Program
