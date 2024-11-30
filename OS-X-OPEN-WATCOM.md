@@ -50,7 +50,7 @@ N.B. _/opt_ is for the installation of add-on application software packages and 
 3. `sudo cp -a . /opt/watcom` to install your OW2 release
 
 ### Set Up Toolchain and Environment for 8086 Cross Compliation
-N.B. The following will set up the environment variables and path until your next restart - edit your _~/.bash_profile_ file to set permanent changes
+N.B. The following will set up the environment variables and path until your next restart 
 1. `export WATCOM=/opt/watcom` to make life easier...
 2. `export PATH=$PATH:$WATCOM/armo64` add to your local path
 3. `export EDDAT=$WATCOM/eddat` editor information path 
@@ -61,4 +61,21 @@ N.B. The following will set up the environment variables and path until your nex
 N.B. **wcl** is the 16-bit "compile and link" utility for C/C++
 1. `wcl -bt=dos $WATCOM/src/hello.c`
 2. run it `dosbox hello.exe`
+
+### Customise OS X terminal bash environment
+NB Terminal.app on macOS, does _not_ follow *NIX convention. When Terminal.app opens a new window, it will run _.bash_profile_ - not, as users familiar with other Unix systems would expect, .bashrc
+1. write a .bashrc file
+```
+export WATCOM=/opt/watcom
+export PATH=$PATH:$WATCOM/armo64
+export EDDAT=$WATCOM/eddat
+export INCLUDE=$WATCOM/h
+export LIB=$WATCOM/lib286
+```
+2. modify _.bash_profile_ to look for a _.bashrc_ file
+```
+if [ -r ~/.bashrc ]; then
+   source ~/.bashrc
+fi
+```
 
