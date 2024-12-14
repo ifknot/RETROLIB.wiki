@@ -4,7 +4,7 @@ Open Watcom has detailed build instructions here: [Building Open Watcom v2](http
 
 However, here is a simple list of actions for setting up DOSBOX and building OpenWatcom v2 GCC or CLang on Linux Debian/Ubuntu/et al 
 
-### Install DOSBOX 
+### Install DOSBOX (see also [DOSBox-X](https://dosbox-x.com/))
 1. `sudo apt update`
 2. `sudo apt install dosbox`
 3. `mkdir ~/dosbox/`
