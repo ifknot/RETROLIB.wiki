@@ -5,7 +5,7 @@
 1. `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 2. follow the on-screen instructions
 
-### Install DOSBOX using Homebrew
+### Install DOSBOX using Homebrew (see also [DOSBox-X](https://dosbox-x.com/))
 1. `brew install dosbox --cask`
 2. make a DOS folder in your home folder `mkdir ~/DOS`
 3. edit DOSBOX's config file `open -e ~/Library/Preferences/DOSBox\ 0.74-3-3\ Preferences`
