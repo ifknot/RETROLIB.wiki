@@ -35,7 +35,7 @@ N.B. The following will set up the environment variables and path until your nex
 
 `export LIB=$WATCOM/lib286` where the 16-bit x86 compilers in OW2 find their OS-independent libraries
 
-`echo LIB` to check
+`echo $LIB` to check
 
 ### Test Compile and Run a Minimal Program
 N.B. wcl is the 16-bit "compile and link" utility for C/C++
