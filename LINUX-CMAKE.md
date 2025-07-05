@@ -37,3 +37,16 @@
 + 32-bit Linux Target cmake command
 
 `cmake -G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux ...`
+
+### It _may_ be necessary to force CMake to use the Watcom Toolchain:
+``` bash
+# Toolchain-watcom.cmake
+set(CMAKE_SYSTEM_NAME DOS)  # Target DOS
+set(CMAKE_C_COMPILER wcl)
+set(CMAKE_CXX_COMPILER wcl)
+set(CMAKE_LINKER wlink)  # Use Watcom's linker
+
+# Watcom-specific flags
+set(CMAKE_C_FLAGS "-bt=dos -l=dos")
+set(CMAKE_EXE_LINKER_FLAGS "system dos")
+```
